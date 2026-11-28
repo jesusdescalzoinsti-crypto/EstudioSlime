@@ -1,0 +1,7 @@
+# Godot 4
+.godot/
+/android/
+export/
+
+# Fotogramas intermedios de Movie Maker (pesados y regenerables)
+render/

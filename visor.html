@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visor de salidas</title>
+<style>
+  :root { --fondo:#1b2238; --panel:#26304e; --texto:#eef2fa; --acento:#ffc84a; }
+  body { margin:0; padding:24px; background:var(--fondo); color:var(--texto);
+         font:16px/1.5 system-ui, sans-serif; }
+  h1 { margin:0 0 4px; font-size:1.4rem; }
+  p.nota { margin:0 0 20px; color:#b9c3dc; }
+  .rejilla { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; }
+  figure { margin:0; padding:12px; background:var(--panel); border-radius:10px; }
+  figcaption { margin-top:8px; font-weight:600; color:var(--acento); }
+  video, img { display:block; width:100%; height:auto; background:#000; }
+  .hueco { display:flex; align-items:center; justify-content:center; min-height:140px;
+           background:#000; }
+  /* Hoja de sprites: 6 fotogramas de 64 px en una sola imagen */
+  .sprite { width:64px; height:64px; background:url("salidas/hoja_slime.png") 0 0 no-repeat;
+            image-rendering:pixelated; transform:scale(3); animation:bote 0.6s steps(6) infinite; }
+  @keyframes bote { to { background-position:-384px 0; } }
+</style>
+</head>
+<body>
+<h1>Visor de salidas</h1>
+<p class="nota">Guarda este archivo junto a la carpeta <code>salidas/</code>. Si una pieza no se ve, falta ese archivo.</p>
+<div class="rejilla">
+  <figure>
+    <video src="salidas/animacion.mp4" controls loop muted playsinline></video>
+    <figcaption>MP4 (H.264)</figcaption>
+  </figure>
+  <figure>
+    <video src="salidas/animacion.webm" controls loop muted playsinline></video>
+    <figcaption>WebM (VP9)</figcaption>
+  </figure>
+  <figure>
+    <img src="salidas/animacion.gif" alt="Animacion en GIF">
+    <figcaption>GIF animado</figcaption>
+  </figure>
+  <figure>
+    <div class="hueco"><div class="sprite"></div></div>
+    <figcaption>Hoja de sprites con CSS (steps)</figcaption>
+  </figure>
+</div>
+</body>
+</html>
