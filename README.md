@@ -49,4 +49,4 @@ Para ver los commits
 git log --oneline
 ```
 
-**Repositorio:** añadir el enlace de GitHub si esta subido
+**Repositorio:** https://github.com/jesusdescalzoinsti-crypto/EstudioSlime
